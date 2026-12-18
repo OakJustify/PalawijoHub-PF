@@ -44,6 +44,10 @@ object Halaman:
   val menuAdmin: List[Halaman] =
     List(Dashboard, Inventaris, Pengadaan, Pesanan, Pengemasan, Riwayat)
 
+  /** Daftar isi pembeli; urutannya menentukan nomor bagian. */
+  val menuPengguna: List[Halaman] =
+    List(Etalase, PesananSaya)
+
   /** Halaman yang hanya sah untuk admin. */
   val khususAdmin: Set[Halaman] =
     menuAdmin.toSet

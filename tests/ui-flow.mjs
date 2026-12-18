@@ -176,7 +176,7 @@ async function alurAdmin() {
   await sampai(() => /dicatat/.test(doc.body.innerHTML), 20000, "pengadaan tersimpan");
   cek(true, "catat pengadaan lewat UI");
 
-  await ke("#/pesanan", () => /Antrean & kekurangan/.test(doc.body.innerHTML), 20000, "halaman pesanan");
+  await ke("#/pesanan", () => /Antrean (&amp;|&) kekurangan/.test(doc.body.innerHTML), 20000, "halaman pesanan");
   const tombolProses = pilih('[data-aksi="proses-pesanan"]');
   if (tombolProses) {
     klik(tombolProses);

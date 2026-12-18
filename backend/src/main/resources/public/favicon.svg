@@ -1,13 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <rect width="16" height="16" fill="#8a6440"/>
-  <rect width="16" height="5" fill="#6ca843"/>
-  <rect y="5" width="3" height="2" fill="#6ca843"/>
-  <rect x="5" y="5" width="4" height="1" fill="#5a8b36"/>
-  <rect x="11" y="5" width="3" height="2" fill="#6ca843"/>
-  <rect x="2" y="7" width="2" height="2" fill="#9a7350"/>
-  <rect x="9" y="8" width="2" height="2" fill="#735033"/>
-  <rect x="13" y="9" width="2" height="2" fill="#9a7350"/>
-  <rect x="4" y="11" width="2" height="2" fill="#735033"/>
-  <rect x="8" y="13" width="3" height="2" fill="#9a7350"/>
-  <rect x="1" y="14" width="2" height="1" fill="#735033"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#173F35"/>
+  <path d="M8 23V9h7.2c3.4 0 5.6 1.9 5.6 5s-2.2 5-5.6 5H12v4H8Zm4-7.6h3c1.3 0 2.1-.7 2.1-1.9s-.8-1.9-2.1-1.9h-3v3.8Z" fill="#FFFFFF"/>
+  <circle cx="24" cy="22" r="3" fill="#E87535"/>
 </svg>
